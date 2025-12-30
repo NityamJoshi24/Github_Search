@@ -47,8 +47,6 @@ class GithubRemoteDatasource {
       }
     );
 
-    print('🌐 Raw API response: ${response.data}');
-
     final List data = response.data as List;
 
     return data.map((json) => GithubRepoModel.fromJson(json)).toList();
